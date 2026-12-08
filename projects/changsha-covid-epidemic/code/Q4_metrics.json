@@ -1,0 +1,10 @@
+{
+  "q_star": 76393.22994608025,
+  "q_mean": 62723.70303356873,
+  "critical_ratio": 0.8620689655172413,
+  "newsvendor_cost_save_pct": 44.86698717715062,
+  "n_vehicles": 7,
+  "total_distance_km": 321.56642812872093,
+  "distance_save_vs_naive_pct": 61.06997553138578,
+  "n_delivery_nodes": 30
+}

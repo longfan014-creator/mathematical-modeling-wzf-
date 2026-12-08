@@ -1,0 +1,11 @@
+{
+  "fill_rate": 0.9425003639158959,
+  "fill_rate_baseline": 0.9430902342807926,
+  "weighted_shortage_opt": 1035.4698494156883,
+  "weighted_shortage_base": 1542.9690287489138,
+  "weighted_improvement_pct": 32.89108011096771,
+  "total_shortage": 1316.5929571089132,
+  "peak_week_demand": 1821.0270683346916,
+  "solve_time_s": 0.004436500000338128,
+  "total_base_beds": 854
+}

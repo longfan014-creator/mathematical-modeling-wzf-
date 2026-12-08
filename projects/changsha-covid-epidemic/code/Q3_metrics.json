@@ -1,0 +1,11 @@
+{
+  "k_star_min": 26,
+  "k_star_max": 32,
+  "k_at_peak": 26,
+  "p_peak": 0.001560291120238,
+  "save_vs_individual_pct": 94.45324299326913,
+  "save_vs_fixed10_pct": 48.51133653946099,
+  "stations_needed_peak": 53,
+  "wait_hours_peak": 0.006892050194564238,
+  "daily_screen": 2000000
+}
